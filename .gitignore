@@ -1,0 +1,11 @@
+data/raw/
+data/features/
+data/labels/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+artifacts/models/rf.joblib
+*.zip
+.DS_Store
+.ipynb_checkpoints/

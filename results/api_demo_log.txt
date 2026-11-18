@@ -1,0 +1,61 @@
+2026-11-18 05:06:51,409 | INFO | Loaded model hgb_tuned | data=~/pathsnap/data/raw | partition=student_test | mode=development
+INFO:     Started server process [1430]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2026-11-18 05:06:56,479 | INFO | PREDICT trip=00000000 n_obs=2503 n_nodes=8542 n_arcs=18196 use_hmm=True
+2026-11-18 05:06:56,860 | INFO | RESULT trip=00000000 top1=0.9804 route_f1=0.9976 continuity=0.9992 restarts=3 timing={'graph_s': 0.058, 'candidates_features_s': 0.037, 'classifier_s': 0.104, 'hmm_s': 0.107, 'total_s': 0.311} eval_s=0.070
+2026-11-18 05:06:56,870 | INFO | POST /predict from 127.0.0.1 -> 200 in 395.8 ms
+INFO:     127.0.0.1:49802 - "POST /predict HTTP/1.1" 200 OK
+2026-11-18 05:06:56,883 | INFO | PREDICT trip=00000007 n_obs=1354 n_nodes=2061 n_arcs=4369 use_hmm=True
+2026-11-18 05:06:57,042 | INFO | RESULT trip=00000007 top1=0.8877 route_f1=0.9911 continuity=1.0000 restarts=2 timing={'graph_s': 0.01, 'candidates_features_s': 0.017, 'classifier_s': 0.046, 'hmm_s': 0.046, 'total_s': 0.122} eval_s=0.036
+2026-11-18 05:06:57,047 | INFO | POST /predict from 127.0.0.1 -> 200 in 165.9 ms
+INFO:     127.0.0.1:49810 - "POST /predict HTTP/1.1" 200 OK
+2026-11-18 05:06:57,060 | INFO | PREDICT trip=00000009 n_obs=1049 n_nodes=6745 n_arcs=13106 use_hmm=True
+2026-11-18 05:06:57,385 | INFO | RESULT trip=00000009 top1=0.9037 route_f1=0.9625 continuity=0.9971 restarts=2 timing={'graph_s': 0.015, 'candidates_features_s': 0.026, 'classifier_s': 0.091, 'hmm_s': 0.155, 'total_s': 0.291} eval_s=0.034
+2026-11-18 05:06:57,391 | INFO | POST /predict from 127.0.0.1 -> 200 in 332.8 ms
+INFO:     127.0.0.1:49812 - "POST /predict HTTP/1.1" 200 OK
+2026-11-18 05:06:57,410 | INFO | PREDICT trip=00000040 n_obs=2995 n_nodes=12945 n_arcs=27026 use_hmm=True
+2026-11-18 05:06:57,854 | INFO | RESULT trip=00000040 top1=0.9716 route_f1=0.9996 continuity=1.0000 restarts=2 timing={'graph_s': 0.059, 'candidates_features_s': 0.035, 'classifier_s': 0.113, 'hmm_s': 0.133, 'total_s': 0.344} eval_s=0.099
+2026-11-18 05:06:57,865 | INFO | POST /predict from 127.0.0.1 -> 200 in 463.2 ms
+INFO:     127.0.0.1:49816 - "POST /predict HTTP/1.1" 200 OK
+2026-11-18 05:06:57,881 | INFO | PREDICT trip=00000052 n_obs=262 n_nodes=1770 n_arcs=3577 use_hmm=True
+2026-11-18 05:06:57,965 | INFO | RESULT trip=00000052 top1=0.9962 route_f1=0.9984 continuity=1.0000 restarts=1 timing={'graph_s': 0.008, 'candidates_features_s': 0.012, 'classifier_s': 0.03, 'hmm_s': 0.024, 'total_s': 0.075} eval_s=0.009
+2026-11-18 05:06:57,967 | INFO | POST /predict from 127.0.0.1 -> 200 in 87.3 ms
+INFO:     127.0.0.1:49828 - "POST /predict HTTP/1.1" 200 OK
+2026-11-18 05:06:57,989 | INFO | PREDICT trip=00000056 n_obs=3958 n_nodes=14759 n_arcs=27631 use_hmm=True
+2026-11-18 05:06:58,879 | INFO | RESULT trip=00000056 top1=0.9537 route_f1=0.9803 continuity=0.9985 restarts=3 timing={'graph_s': 0.042, 'candidates_features_s': 0.07, 'classifier_s': 0.262, 'hmm_s': 0.351, 'total_s': 0.734} eval_s=0.155
+2026-11-18 05:06:58,896 | INFO | POST /predict from 127.0.0.1 -> 200 in 913.2 ms
+INFO:     127.0.0.1:49838 - "POST /predict HTTP/1.1" 200 OK
+2026-11-18 05:06:58,916 | INFO | PREDICT trip=00000065 n_obs=768 n_nodes=6448 n_arcs=13184 use_hmm=True
+2026-11-18 05:06:59,151 | INFO | RESULT trip=00000065 top1=0.9688 route_f1=0.9911 continuity=1.0000 restarts=2 timing={'graph_s': 0.024, 'candidates_features_s': 0.021, 'classifier_s': 0.073, 'hmm_s': 0.09, 'total_s': 0.21} eval_s=0.025
+2026-11-18 05:06:59,155 | INFO | POST /predict from 127.0.0.1 -> 200 in 245.5 ms
+INFO:     127.0.0.1:49848 - "POST /predict HTTP/1.1" 200 OK
+2026-11-18 05:06:59,172 | INFO | PREDICT trip=00000076 n_obs=1486 n_nodes=26635 n_arcs=56027 use_hmm=True
+2026-11-18 05:07:00,119 | INFO | RESULT trip=00000076 top1=0.9697 route_f1=0.9785 continuity=0.9973 restarts=1 timing={'graph_s': 0.078, 'candidates_features_s': 0.036, 'classifier_s': 0.122, 'hmm_s': 0.654, 'total_s': 0.896} eval_s=0.050
+2026-11-18 05:07:00,127 | INFO | POST /predict from 127.0.0.1 -> 200 in 961.2 ms
+INFO:     127.0.0.1:49850 - "POST /predict HTTP/1.1" 200 OK
+2026-11-18 05:07:00,142 | INFO | PREDICT trip=00000077 n_obs=3911 n_nodes=4424 n_arcs=9622 use_hmm=True
+2026-11-18 05:07:00,996 | INFO | RESULT trip=00000077 top1=0.7732 route_f1=0.9792 continuity=1.0000 restarts=3 timing={'graph_s': 0.023, 'candidates_features_s': 0.066, 'classifier_s': 0.288, 'hmm_s': 0.346, 'total_s': 0.735} eval_s=0.119
+2026-11-18 05:07:01,011 | INFO | POST /predict from 127.0.0.1 -> 200 in 871.5 ms
+INFO:     127.0.0.1:60084 - "POST /predict HTTP/1.1" 200 OK
+2026-11-18 05:07:01,029 | INFO | PREDICT trip=00000091 n_obs=874 n_nodes=6360 n_arcs=12303 use_hmm=True
+2026-11-18 05:07:01,279 | INFO | RESULT trip=00000091 top1=0.9348 route_f1=0.9823 continuity=0.9954 restarts=2 timing={'graph_s': 0.019, 'candidates_features_s': 0.022, 'classifier_s': 0.077, 'hmm_s': 0.102, 'total_s': 0.223} eval_s=0.027
+2026-11-18 05:07:01,284 | INFO | POST /predict from 127.0.0.1 -> 200 in 256.8 ms
+INFO:     127.0.0.1:60090 - "POST /predict HTTP/1.1" 200 OK
+2026-11-18 05:07:11,143 | INFO | GET /health from 127.0.0.1 -> 200 in 1.4 ms
+INFO:     127.0.0.1:51118 - "GET /health HTTP/1.1" 200 OK
+2026-11-18 05:07:11,180 | INFO | GET /trips from 127.0.0.1 -> 200 in 1.0 ms
+INFO:     127.0.0.1:51134 - "GET /trips HTTP/1.1" 200 OK
+2026-11-18 05:07:11,192 | INFO | GET /health from 127.0.0.1 -> 200 in 0.9 ms
+INFO:     127.0.0.1:51142 - "GET /health HTTP/1.1" 200 OK
+2026-11-18 05:07:11,196 | INFO | GET /trips from 127.0.0.1 -> 200 in 0.7 ms
+INFO:     127.0.0.1:51152 - "GET /trips HTTP/1.1" 200 OK
+2026-11-18 05:07:11,204 | INFO | GET /health from 127.0.0.1 -> 200 in 0.6 ms
+INFO:     127.0.0.1:51160 - "GET /health HTTP/1.1" 200 OK
+2026-11-18 05:07:11,206 | INFO | GET /trips from 127.0.0.1 -> 200 in 0.5 ms
+INFO:     127.0.0.1:51164 - "GET /trips HTTP/1.1" 200 OK
+2026-11-18 05:07:11,211 | INFO | PREDICT trip=00000009 n_obs=1049 n_nodes=6745 n_arcs=13106 use_hmm=True
+2026-11-18 05:07:11,600 | INFO | RESULT trip=00000009 top1=0.9037 route_f1=0.9625 continuity=0.9971 restarts=2 timing={'graph_s': 0.016, 'candidates_features_s': 0.032, 'classifier_s': 0.1, 'hmm_s': 0.196, 'total_s': 0.35} eval_s=0.040
+2026-11-18 05:07:11,606 | INFO | POST /predict from 127.0.0.1 -> 200 in 398.4 ms
+INFO:     127.0.0.1:51170 - "POST /predict HTTP/1.1" 200 OK

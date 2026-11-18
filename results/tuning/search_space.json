@@ -1,0 +1,9 @@
+{
+  "learning_rate": "log-uniform [0.02, 0.3]",
+  "max_leaf_nodes": "int [15, 127]",
+  "min_samples_leaf": "log-int [10, 300]",
+  "l2_regularization": "log-uniform [1e-4, 10]",
+  "max_features": "uniform [0.4, 1.0]",
+  "class_weight": "{balanced, None}",
+  "fixed": "max_iter=500 with early stopping (loss, 10% val, patience 20)"
+}

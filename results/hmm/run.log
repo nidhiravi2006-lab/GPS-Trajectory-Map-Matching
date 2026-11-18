@@ -1,0 +1,94 @@
+{'model': 'hgb_untuned', 'params': '{"max_iter": 300, "learning_rate": 0.1, "max_leaf_nodes": 31, "min_samples_leaf": 20, "l2_regularization": 0.0, "class_weight": "balanced", "early_stopping": true, "scoring": "loss", "validation_fraction": 0.1, "n_iter_no_change": 20}', 'cv_macro_f1': np.float64(0.8841333553179875), 'cv_macro_f1_std': np.float64(0.0351543913843131), 'cv_top1': np.float64(0.851585777868731), 'cv_top1_std': np.float64(0.05618777537912752), 'cv_log_loss': np.float64(0.15792616126869313), 'test_top1': np.float64(0.8657816338263733), 'test_macro_f1': 0.8869651768223297, 'test_log_loss': 0.14226856747044753, 'fit_s': 6.295379400253296, 'infer_ms_per_1k_obs': 13.00149023657303, 'n_iter': 102}
+{'model': 'hgb_tuned', 'params': '{"learning_rate": 0.029180149047462245, "max_leaf_nodes": 48, "min_samples_leaf": 34, "l2_regularization": 0.019069966103000432, "max_features": 0.8711055768358081, "class_weight": null, "max_iter": 500, "early_stopping": true, "scoring": "loss", "validation_fraction": 0.1, "n_iter_no_change": 20}', 'cv_macro_f1': np.float64(0.9126337611264551), 'cv_macro_f1_std': np.float64(0.03300791243448966), 'cv_top1': np.float64(0.8539720009227846), 'cv_top1_std': np.float64(0.05731776190900983), 'cv_log_loss': np.float64(0.10256507989000933), 'test_top1': np.float64(0.8665133538911828), 'test_macro_f1': 0.9178878167606624, 'test_log_loss': 0.08675973169569476, 'fit_s': 25.489377737045288, 'infer_ms_per_1k_obs': 54.920491196666234, 'n_iter': 500}
+final classifier: hgb_tuned
+{'beta': 3.0, 'w_emit': 0.5, 'train_oof_hmm_top1': 0.9319436918500755, 'secs': 8.088324069976807}
+{'beta': 3.0, 'w_emit': 1.0, 'train_oof_hmm_top1': 0.9313672365887683, 'secs': 8.16079330444336}
+{'beta': 3.0, 'w_emit': 2.0, 'train_oof_hmm_top1': 0.9285426058083632, 'secs': 8.377312183380127}
+{'beta': 6.0, 'w_emit': 0.5, 'train_oof_hmm_top1': 0.9313672365887683, 'secs': 8.345208406448364}
+{'beta': 6.0, 'w_emit': 1.0, 'train_oof_hmm_top1': 0.9285426058083632, 'secs': 7.9659693241119385}
+{'beta': 6.0, 'w_emit': 2.0, 'train_oof_hmm_top1': 0.9255450384495659, 'secs': 8.487433910369873}
+{'beta': 10.0, 'w_emit': 0.5, 'train_oof_hmm_top1': 0.9292574103323841, 'secs': 8.537729501724243}
+{'beta': 10.0, 'w_emit': 1.0, 'train_oof_hmm_top1': 0.9263751340258483, 'secs': 8.699540615081787}
+{'beta': 10.0, 'w_emit': 2.0, 'train_oof_hmm_top1': 0.9234121539827294, 'secs': 8.249204158782959}
+{'beta': 20.0, 'w_emit': 0.5, 'train_oof_hmm_top1': 0.9263751340258483, 'secs': 8.146421670913696}
+{'beta': 20.0, 'w_emit': 1.0, 'train_oof_hmm_top1': 0.9234121539827294, 'secs': 7.99263334274292}
+{'beta': 20.0, 'w_emit': 2.0, 'train_oof_hmm_top1': 0.9205183485709674, 'secs': 8.788523197174072}
+{'beta': 40.0, 'w_emit': 0.5, 'train_oof_hmm_top1': 0.9234121539827294, 'secs': 8.690290927886963}
+{'beta': 40.0, 'w_emit': 1.0, 'train_oof_hmm_top1': 0.9205183485709674, 'secs': 8.309738397598267}
+{'beta': 40.0, 'w_emit': 2.0, 'train_oof_hmm_top1': 0.9173478446337779, 'secs': 8.20176076889038}
+classifier-only OOF top1 on tuning trips 0.8563704070927055 best decoder HMMConfig(beta=3.0, w_emit=0.5, v_max=45.0, slack_m=60.0, back_tol_m=15.0, gap_break_s=120.0)
+{'trip_id': '00000000', 'n_obs': 2503, 'n_aligned': 2503, 'clf_top1': 0.9480623252097483, 'hmm_top1': 0.9804234918098282, 'clf_continuity': 0.9888089528377298, 'hmm_continuity': 0.9992006394884093, 'clf_breaks': 28, 'hmm_breaks': 2, 'clf_route_precision': 0.9289661281896431, 'clf_route_recall': 0.9992849258167487, 'clf_route_f1': 0.9628433461146004, 'hmm_route_precision': 0.9952881722544907, 'hmm_route_recall': 1.0, 'hmm_route_f1': 0.9976385226900908, 'hmm_restarts': 3, 'hmm_segments': 3, 'hmm_no_cand': 0, 'changed_obs': 134, 'hmm_fixed': 95, 'hmm_broke': 14, 'hmm_s': 0.10867667198181152}
+{'trip_id': '00000007', 'n_obs': 1354, 'n_aligned': 1354, 'clf_top1': 0.9239290989660266, 'hmm_top1': 0.8877400295420975, 'clf_continuity': 0.9985218033998522, 'hmm_continuity': 1.0, 'clf_breaks': 2, 'hmm_breaks': 0, 'clf_route_precision': 0.9751383947853999, 'clf_route_recall': 0.9930239460505107, 'clf_route_f1': 0.9839999035078485, 'hmm_route_precision': 0.9892229919963742, 'hmm_route_recall': 0.9930239460505107, 'hmm_route_f1': 0.9911198248630091, 'hmm_restarts': 2, 'hmm_segments': 2, 'hmm_no_cand': 0, 'changed_obs': 114, 'hmm_fixed': 32, 'hmm_broke': 81, 'hmm_s': 0.043782711029052734}
+{'trip_id': '00000009', 'n_obs': 1049, 'n_aligned': 1049, 'clf_top1': 0.8598665395614872, 'hmm_top1': 0.90371782650143, 'clf_continuity': 0.9704198473282443, 'hmm_continuity': 0.9971374045801527, 'clf_breaks': 31, 'hmm_breaks': 3, 'clf_route_precision': 0.8416543758519569, 'clf_route_recall': 0.9420165080231859, 'clf_route_f1': 0.8890118948176925, 'hmm_route_precision': 0.9535288447902024, 'hmm_route_recall': 0.9716216473381162, 'hmm_route_f1': 0.9624902268655625, 'hmm_restarts': 2, 'hmm_segments': 2, 'hmm_no_cand': 0, 'changed_obs': 106, 'hmm_fixed': 64, 'hmm_broke': 18, 'hmm_s': 0.16602444648742676}
+{'trip_id': '00000040', 'n_obs': 2995, 'n_aligned': 2995, 'clf_top1': 0.927212020033389, 'hmm_top1': 0.9716193656093489, 'clf_continuity': 0.9926519706078825, 'hmm_continuity': 1.0, 'clf_breaks': 22, 'hmm_breaks': 0, 'clf_route_precision': 0.8861514284082198, 'clf_route_recall': 0.9955733573440156, 'clf_route_f1': 0.9376809609731406, 'hmm_route_precision': 0.9991556546920765, 'hmm_route_recall': 1.0, 'hmm_route_f1': 0.9995776490410129, 'hmm_restarts': 2, 'hmm_segments': 2, 'hmm_no_cand': 0, 'changed_obs': 214, 'hmm_fixed': 155, 'hmm_broke': 22, 'hmm_s': 0.1727604866027832}
+{'trip_id': '00000052', 'n_obs': 262, 'n_aligned': 262, 'clf_top1': 0.9580152671755725, 'hmm_top1': 0.9961832061068703, 'clf_continuity': 0.9808429118773946, 'hmm_continuity': 1.0, 'clf_breaks': 5, 'hmm_breaks': 0, 'clf_route_precision': 0.9363885241631057, 'clf_route_recall': 0.9701070192076949, 'clf_route_f1': 0.9529495971336618, 'hmm_route_precision': 1.0, 'hmm_route_recall': 0.996867720996692, 'hmm_route_f1': 0.9984314038579657, 'hmm_restarts': 1, 'hmm_segments': 1, 'hmm_no_cand': 0, 'changed_obs': 10, 'hmm_fixed': 10, 'hmm_broke': 0, 'hmm_s': 0.0222928524017334}
+{'trip_id': '00000056', 'n_obs': 3958, 'n_aligned': 3931, 'clf_top1': 0.8984991096413126, 'hmm_top1': 0.9537013482574409, 'clf_continuity': 0.9431387414708112, 'hmm_continuity': 0.9984836997725549, 'clf_breaks': 225, 'hmm_breaks': 6, 'clf_route_precision': 0.8802732256723278, 'clf_route_recall': 0.9669142938423019, 'clf_route_f1': 0.9215618397128337, 'hmm_route_precision': 0.9621109624499717, 'hmm_route_recall': 0.9992384811241748, 'hmm_route_f1': 0.9803233176435079, 'hmm_restarts': 3, 'hmm_segments': 3, 'hmm_no_cand': 0, 'changed_obs': 376, 'hmm_fixed': 270, 'hmm_broke': 53, 'hmm_s': 0.3346686363220215}
+{'trip_id': '00000065', 'n_obs': 768, 'n_aligned': 768, 'clf_top1': 0.87890625, 'hmm_top1': 0.96875, 'clf_continuity': 0.9830287206266318, 'hmm_continuity': 1.0, 'clf_breaks': 13, 'hmm_breaks': 0, 'clf_route_precision': 0.8678316819865158, 'clf_route_recall': 0.9785887698388896, 'clf_route_f1': 0.9198883572404264, 'hmm_route_precision': 0.9824346870888345, 'hmm_route_recall': 1.0, 'hmm_route_f1': 0.991139525036782, 'hmm_restarts': 2, 'hmm_segments': 2, 'hmm_no_cand': 0, 'changed_obs': 84, 'hmm_fixed': 72, 'hmm_broke': 3, 'hmm_s': 0.11106729507446289}
+{'trip_id': '00000076', 'n_obs': 1486, 'n_aligned': 1486, 'clf_top1': 0.8983849259757739, 'hmm_top1': 0.9697173620457604, 'clf_continuity': 0.967654986522911, 'hmm_continuity': 0.9973045822102425, 'clf_breaks': 48, 'hmm_breaks': 4, 'clf_route_precision': 0.8163296948113813, 'clf_route_recall': 0.9688617752728889, 'clf_route_f1': 0.886079337232768, 'hmm_route_precision': 0.9592930472754362, 'hmm_route_recall': 0.9984177783564847, 'hmm_route_f1': 0.9784644601374232, 'hmm_restarts': 1, 'hmm_segments': 1, 'hmm_no_cand': 0, 'changed_obs': 147, 'hmm_fixed': 120, 'hmm_broke': 14, 'hmm_s': 0.6086657047271729}
+{'trip_id': '00000077', 'n_obs': 3911, 'n_aligned': 3911, 'clf_top1': 0.6957299923293275, 'hmm_top1': 0.7732037841984147, 'clf_continuity': 0.992838874680307, 'hmm_continuity': 1.0, 'clf_breaks': 28, 'hmm_breaks': 0, 'clf_route_precision': 0.6763434942809415, 'clf_route_recall': 0.9944832657156197, 'clf_route_f1': 0.8051251069732791, 'hmm_route_precision': 0.9592173128072564, 'hmm_route_recall': 1.0, 'hmm_route_f1': 0.9791841941543952, 'hmm_restarts': 3, 'hmm_segments': 3, 'hmm_no_cand': 0, 'changed_obs': 1227, 'hmm_fixed': 664, 'hmm_broke': 361, 'hmm_s': 0.3428976535797119}
+{'trip_id': '00000091', 'n_obs': 874, 'n_aligned': 874, 'clf_top1': 0.8718535469107551, 'hmm_top1': 0.9347826086956522, 'clf_continuity': 0.9576174112256587, 'hmm_continuity': 0.995418098510882, 'clf_breaks': 37, 'hmm_breaks': 4, 'clf_route_precision': 0.9029244422464499, 'clf_route_recall': 0.9812092803972785, 'clf_route_f1': 0.9404405128810269, 'hmm_route_precision': 0.9693469551059944, 'hmm_route_recall': 0.9955755069477659, 'hmm_route_f1': 0.9822861765539934, 'hmm_restarts': 2, 'hmm_segments': 2, 'hmm_no_cand': 0, 'changed_obs': 96, 'hmm_fixed': 68, 'hmm_broke': 13, 'hmm_s': 0.09519243240356445}
+{
+  "obs_weighted_clf_top1": 0.8665133538911828,
+  "obs_weighted_hmm_top1": 0.9172633669576125,
+  "trip_mean_clf_top1": 0.8860459075803393,
+  "trip_mean_hmm_top1": 0.9339839022766844,
+  "trip_mean_clf_continuity": 0.9775524220577424,
+  "trip_mean_hmm_continuity": 0.9987544424562241,
+  "trip_mean_clf_breaks": 43.9,
+  "trip_mean_hmm_breaks": 1.9,
+  "trip_mean_clf_route_precision": 0.8712001390395943,
+  "trip_mean_clf_route_recall": 0.9790063141509133,
+  "trip_mean_clf_route_f1": 0.9199580856587277,
+  "trip_mean_hmm_route_precision": 0.9769598628460636,
+  "trip_mean_hmm_route_recall": 0.9954745080813744,
+  "trip_mean_hmm_route_f1": 0.9860655300843743,
+  "trip_mean_hmm_restarts": 2.1,
+  "trip_mean_hmm_segments": 2.1,
+  "trip_mean_hmm_no_cand": 0.0,
+  "trip_mean_hmm_fixed": 155.0,
+  "trip_mean_hmm_broke": 57.9,
+  "trip_mean_hmm_s": 0.20060288906097412,
+  "final_classifier": "hgb_tuned",
+  "decoder": {
+    "beta": 3.0,
+    "w_emit": 0.5,
+    "v_max": 45.0,
+    "slack_m": 60.0,
+    "back_tol_m": 15.0,
+    "gap_break_s": 120.0
+  },
+  "classifier_only_top1_on_tuning_trips": 0.8563704070927055,
+  "tuning_trips": [
+    "00000001",
+    "00000005",
+    "00000006",
+    "00000012",
+    "00000013",
+    "00000016",
+    "00000021",
+    "00000024",
+    "00000028",
+    "00000035",
+    "00000037",
+    "00000038",
+    "00000041",
+    "00000042",
+    "00000043",
+    "00000047",
+    "00000048",
+    "00000051",
+    "00000055",
+    "00000058",
+    "00000061",
+    "00000068",
+    "00000069",
+    "00000078",
+    "00000079",
+    "00000081",
+    "00000084",
+    "00000085",
+    "00000088",
+    "00000092"
+  ]
+}
+saved artifacts/final_model.json

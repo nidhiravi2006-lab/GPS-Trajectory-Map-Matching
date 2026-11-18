@@ -1,0 +1,3 @@
+partition,trips,obs,nan_track,nan_nodes,non_monotonic,gaps_gt30s,max_gap_s,route_breaks,dup_arcs,isolated_nodes
+student_test,10,19160,0,0,0,2,210.0,1,128,0
+train,80,208417,0,0,0,133,153064.0,13,1775,0

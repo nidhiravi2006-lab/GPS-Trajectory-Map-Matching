@@ -1,0 +1,80 @@
+{
+  "student_test": {
+    "trips": 10,
+    "obs_total": 19160,
+    "obs_min": 262,
+    "obs_median": 1420.0,
+    "obs_max": 3958,
+    "route_entries_total": 3477,
+    "nodes_median": 6596.5,
+    "arcs_median": 13145.0,
+    "all_files_present": true,
+    "nan_values": 0,
+    "non_monotonic_trips": 0,
+    "frac_dt_1s_mean": 0.9819896936551981,
+    "gaps_gt5s": 44,
+    "gaps_gt30s": 2,
+    "max_gap_s": 210.0,
+    "dup_coord_steps": 0,
+    "arc_ids_valid": true,
+    "route_ids_valid": true,
+    "trips_with_route_breaks": 1,
+    "route_breaks_total": 1,
+    "trips_with_repeated_route_arcs": 1,
+    "self_loops": 2,
+    "dup_arcs": 128,
+    "frac_arcs_with_reverse_mean": 0.9268660689141436,
+    "isolated_nodes_total": 0,
+    "weak_components_median": 11.0,
+    "largest_strong_frac_min": 0.8169491525423729,
+    "proj_max_err_m": 0.1082480773146699,
+    "lon_range": [
+      -93.424337,
+      77.271115
+    ],
+    "lat_range": [
+      42.645529,
+      61.69959
+    ],
+    "route_to_track_len_ratio_median": 0.8663490109257945
+  },
+  "train": {
+    "trips": 80,
+    "obs_total": 208417,
+    "obs_min": 361,
+    "obs_median": 1529.0,
+    "obs_max": 19313,
+    "route_entries_total": 31336,
+    "nodes_median": 9608.0,
+    "arcs_median": 19526.5,
+    "all_files_present": true,
+    "nan_values": 0,
+    "non_monotonic_trips": 0,
+    "frac_dt_1s_mean": 0.9383341170217598,
+    "gaps_gt5s": 1216,
+    "gaps_gt30s": 133,
+    "max_gap_s": 153064.0,
+    "dup_coord_steps": 6,
+    "arc_ids_valid": true,
+    "route_ids_valid": true,
+    "trips_with_route_breaks": 10,
+    "route_breaks_total": 13,
+    "trips_with_repeated_route_arcs": 9,
+    "self_loops": 22,
+    "dup_arcs": 1775,
+    "frac_arcs_with_reverse_mean": 0.9216330525862503,
+    "isolated_nodes_total": 0,
+    "weak_components_median": 20.0,
+    "largest_strong_frac_min": 0.6358574610244989,
+    "proj_max_err_m": 0.6797643814929017,
+    "lon_range": [
+      -100.418538,
+      137.237029
+    ],
+    "lat_range": [
+      -34.640291,
+      61.267258
+    ],
+    "route_to_track_len_ratio_median": 0.8443241764189663
+  }
+}
